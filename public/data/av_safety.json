@@ -2,7 +2,7 @@
   "meta": {
     "source": "NHTSA Standing General Order 2021-01 (ADS crash reports)",
     "sourceUrl": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/SGO-2021-01_Incident_Reports_ADS.csv",
-    "fetchedAt": "2026-12-05T18:31:00.498Z",
+    "fetchedAt": "2026-12-06T18:23:07.650Z",
     "totalIncidents": 1792,
     "dateRange": "2025-04 to 2026-10"
   },
