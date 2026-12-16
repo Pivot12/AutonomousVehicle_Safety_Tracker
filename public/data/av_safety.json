@@ -2,9 +2,9 @@
   "meta": {
     "source": "NHTSA Standing General Order 2021-01 (ADS crash reports)",
     "sourceUrl": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/SGO-2021-01_Incident_Reports_ADS.csv",
-    "fetchedAt": "2026-12-15T07:11:08.593Z",
-    "totalIncidents": 1792,
-    "dateRange": "2025-04 to 2026-10"
+    "fetchedAt": "2026-12-16T04:35:55.467Z",
+    "totalIncidents": 2008,
+    "dateRange": "2025-04 to 2026-11"
   },
   "byMonth": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "month": "2025-06",
-      "count": 61
+      "count": 62
     },
     {
       "month": "2025-07",
@@ -37,11 +37,11 @@
     },
     {
       "month": "2025-12",
-      "count": 116
+      "count": 118
     },
     {
       "month": "2026-01",
-      "count": 123
+      "count": 124
     },
     {
       "month": "2026-02",
@@ -49,69 +49,73 @@
     },
     {
       "month": "2026-03",
-      "count": 146
+      "count": 147
     },
     {
       "month": "2026-04",
-      "count": 146
+      "count": 149
     },
     {
       "month": "2026-05",
-      "count": 118
+      "count": 119
     },
     {
       "month": "2026-06",
-      "count": 131
+      "count": 132
     },
     {
       "month": "2026-07",
-      "count": 121
+      "count": 123
     },
     {
       "month": "2026-08",
-      "count": 131
+      "count": 133
     },
     {
       "month": "2026-09",
-      "count": 163
+      "count": 164
     },
     {
       "month": "2026-10",
-      "count": 18
+      "count": 184
+    },
+    {
+      "month": "2026-11",
+      "count": 35
     }
   ],
   "byEntity": [
     {
       "name": "Waymo LLC",
-      "count": 1452
+      "count": 1619
     },
     {
       "name": "Avride Inc.",
-      "count": 99
+      "count": 113
     },
     {
       "name": "Zoox, Inc.",
-      "count": 94
+      "count": 100
     },
     {
       "name": "Tesla, Inc.",
-      "count": 65
+      "count": 89
     },
     {
       "name": "May Mobility",
-      "count": 22
+      "count": 24
     },
     {
       "name": "Motional",
       "count": 16
     },
     {
-      "name": "Nuro",
-      "count": 8
+      "name": "Aurora Operations, Inc.",
+      "count": 9
     },
     {
-      "name": "Aurora Operations, Inc.",
-      "count": 8
+      "name": "Nuro",
+      "count": 9
     },
     {
       "name": "MOIA America LLC",
@@ -126,12 +130,12 @@
       "count": 4
     },
     {
-      "name": "Stack AV",
+      "name": "Waabi",
       "count": 3
     },
     {
-      "name": "Waabi",
-      "count": 2
+      "name": "Stack AV",
+      "count": 3
     },
     {
       "name": "PlusAI Inc",
@@ -145,35 +149,35 @@
   "bySeverity": [
     {
       "name": "Property Damage. No Injured Reported",
-      "count": 1488
+      "count": 1667
     },
     {
       "name": "Minor W/O Hospitalization",
-      "count": 119
+      "count": 140
     },
     {
       "name": "No Injured Reported",
-      "count": 91
+      "count": 94
     },
     {
       "name": "Minor W/ Hospitalization",
-      "count": 43
+      "count": 48
     },
     {
       "name": "Unknown",
-      "count": 28
+      "count": 31
     },
     {
       "name": "Moderate W/ Hospitalization",
-      "count": 9
+      "count": 11
     },
     {
       "name": "Moderate W/O Hospitalization",
-      "count": 6
+      "count": 8
     },
     {
       "name": "Serious W/ Hospitalization",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Fatality",
@@ -183,34 +187,38 @@
   "byState": [
     {
       "name": "CA",
-      "count": 906
+      "count": 993
     },
     {
       "name": "TX",
-      "count": 393
+      "count": 458
     },
     {
       "name": "AZ",
-      "count": 226
+      "count": 241
     },
     {
       "name": "GA",
-      "count": 96
+      "count": 109
     },
     {
       "name": "FL",
-      "count": 65
+      "count": 81
     },
     {
       "name": "NV",
-      "count": 60
+      "count": 67
     },
     {
       "name": "TN",
-      "count": 14
+      "count": 17
     },
     {
       "name": "PA",
+      "count": 9
+    },
+    {
+      "name": "CO",
       "count": 8
     },
     {
@@ -218,12 +226,12 @@
       "count": 7
     },
     {
-      "name": "CO",
+      "name": "MN",
       "count": 5
     },
     {
-      "name": "MN",
-      "count": 3
+      "name": "LA",
+      "count": 4
     },
     {
       "name": "NM",
@@ -236,20 +244,366 @@
     {
       "name": "Unknown",
       "count": 2
-    },
-    {
-      "name": "LA",
-      "count": 1
     }
   ],
   "recent": [
     {
-      "date": "OCT-2026",
-      "ym": "2026-10",
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Animal"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Minor W/O Hospitalization",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "FL",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "AZ",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Heavy Truck"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Model Y",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Heavy Truck"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Zoox, Inc.",
+      "make": "ZOOX",
+      "model": "Zoox",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Zoox, Inc.",
+      "make": "TOYOTA",
+      "model": "Highlander",
+      "state": "AZ",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "GA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Van"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CO",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
       "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Bus"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other, see Narrative"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "GA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Heavy Truck"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Heavy Truck"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Heavy Truck"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Model Y",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Minor W/ Hospitalization",
+      "crashWith": "Non-Motorist: Pedestrian"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "LA",
+      "severity": "Moderate W/ Hospitalization",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "FL",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "AZ",
+      "severity": "Minor W/O Hospitalization",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "NOV-2026",
+      "ym": "2026-11",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Zoox, Inc.",
+      "make": "ZOOX",
+      "model": "Zoox",
+      "state": "NV",
       "severity": "Property Damage. No Injured Reported",
       "crashWith": "SUV"
     },
@@ -261,451 +615,151 @@
       "model": "Zoox",
       "state": "NV",
       "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
+      "crashWith": "Heavy Truck"
     },
     {
       "date": "OCT-2026",
       "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Minor W/O Hospitalization",
+      "entity": "Zoox, Inc.",
+      "make": "ZOOX",
+      "model": "Zoox",
+      "state": "NV",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Zoox, Inc.",
+      "make": "ZOOX",
+      "model": "Zoox",
+      "state": "FL",
+      "severity": "Property Damage. No Injured Reported",
       "crashWith": "SUV"
     },
     {
       "date": "OCT-2026",
       "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Cybercab",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Cybercab",
+      "state": "TX",
       "severity": "Property Damage. No Injured Reported",
       "crashWith": "Pickup Truck"
     },
     {
       "date": "OCT-2026",
       "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Cybercab",
+      "state": "TX",
       "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Heavy Truck"
+      "crashWith": "Bus"
     },
     {
       "date": "OCT-2026",
       "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "AZ",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Cybercab",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Model Y",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Model Y",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Model Y",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other, see Narrative"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Cybercab",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Model Y",
+      "state": "TX",
       "severity": "Property Damage. No Injured Reported",
       "crashWith": "Pole / Tree"
     },
     {
       "date": "OCT-2026",
       "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "GA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "OCT-2026",
-      "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "GA",
-      "severity": "Serious W/ Hospitalization",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "OCT-2026",
-      "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "OCT-2026",
-      "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Heavy Truck"
-    },
-    {
-      "date": "OCT-2026",
-      "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other Fixed Object"
-    },
-    {
-      "date": "OCT-2026",
-      "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "OCT-2026",
-      "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "OCT-2026",
-      "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "OCT-2026",
-      "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "GA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Heavy Truck"
-    },
-    {
-      "date": "OCT-2026",
-      "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "OCT-2026",
-      "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "OCT-2026",
-      "ym": "2026-10",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "GA",
-      "severity": "Minor W/ Hospitalization",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Avride Inc.",
-      "make": "HYUNDAI",
-      "model": "Ioniq 5",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Avride Inc.",
-      "make": "HYUNDAI",
-      "model": "Ioniq 5",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Avride Inc.",
-      "make": "HYUNDAI",
-      "model": "Ioniq 5",
-      "state": "TX",
-      "severity": "No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Avride Inc.",
-      "make": "HYUNDAI",
-      "model": "Ioniq 5",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Heavy Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Avride Inc.",
-      "make": "HYUNDAI",
-      "model": "Ioniq 5",
-      "state": "TX",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Avride Inc.",
-      "make": "HYUNDAI",
-      "model": "Ioniq 5",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Avride Inc.",
-      "make": "HYUNDAI",
-      "model": "Ioniq 5",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "ZOOX",
-      "model": "Zoox",
-      "state": "NV",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "ZOOX",
-      "model": "Zoox",
-      "state": "NV",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Motorcycle"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "ZOOX",
-      "model": "Zoox",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "ZOOX",
-      "model": "Zoox",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "ZOOX",
-      "model": "Zoox",
-      "state": "NV",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "ZOOX",
-      "model": "Zoox",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "ZOOX",
-      "model": "Zoox",
-      "state": "NV",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "ZOOX",
-      "model": "Zoox",
-      "state": "NV",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "ZOOX",
-      "model": "Zoox",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "ZOOX",
-      "model": "Zoox",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Tesla, Inc.",
-      "make": "TESLA",
-      "model": "Model Y",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other Fixed Object"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "FL",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Animal"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TN",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Animal"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Tesla, Inc.",
-      "make": "TESLA",
-      "model": "Model Y",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Tesla, Inc.",
-      "make": "TESLA",
-      "model": "Model Y",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
       "entity": "Tesla, Inc.",
       "make": "TESLA",
       "model": "Cybercab",
       "state": "TX",
       "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other Fixed Object"
+      "crashWith": "Pickup Truck"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Aurora Operations, Inc.",
+      "make": "INTERNATIONAL",
+      "model": "LT62F",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other, see Narrative"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Minor W/O Hospitalization",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
@@ -714,38 +768,38 @@
       "crashWith": "Other, see Narrative"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "TN",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other, see Narrative"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
       "state": "TX",
       "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Animal"
+      "crashWith": "Other Fixed Object"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "ZEEKR",
       "model": "RT",
-      "state": "CO",
+      "state": "MN",
       "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
+      "crashWith": "Other Fixed Object"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "FL",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Heavy Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "ZEEKR",
       "model": "RT",
@@ -754,298 +808,8 @@
       "crashWith": "Other, see Narrative"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "FL",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Van"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "FL",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Bus"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "GA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other Fixed Object"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "GA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "FL",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TN",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "GA",
-      "severity": "Moderate W/O Hospitalization",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other Fixed Object"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
@@ -1054,48 +818,28 @@
       "crashWith": "SUV"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "FL",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Bus"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
       "state": "CA",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "Non-Motorist: Scooter - Skateboard"
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
+      "make": "ZEEKR",
+      "model": "RT",
       "state": "CA",
       "severity": "Property Damage. No Injured Reported",
       "crashWith": "Other Fixed Object"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "ZEEKR",
       "model": "RT",
@@ -1104,448 +848,38 @@
       "crashWith": "SUV"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
-      "state": "CA",
+      "state": "TX",
       "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Heavy Truck"
+      "crashWith": "Passenger Car"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
       "state": "FL",
       "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TN",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "GA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Van"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "GA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "FL",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Van"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "May Mobility",
-      "make": "TOYOTA",
-      "model": "Sienna",
-      "state": "GA",
-      "severity": "No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Gatik AI Inc.",
-      "make": "ISUZU",
-      "model": "FTR",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Bot Auto",
-      "make": "FREIGHTLINER",
-      "model": "Cascadia",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Nuro",
-      "make": "Lucid",
-      "model": "Gravity",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
       "crashWith": "Heavy Truck"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Motional",
-      "make": "HYUNDAI",
-      "model": "Ioniq 5",
-      "state": "NV",
-      "severity": "No Injured Reported",
-      "crashWith": "Other Fixed Object"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Tesla, Inc.",
-      "make": "TESLA",
-      "model": "Model Y",
-      "state": "TX",
-      "severity": "Minor W/ Hospitalization",
-      "crashWith": "Other Fixed Object"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "ZEEKR",
       "model": "RT",
-      "state": "LA",
-      "severity": "Minor W/ Hospitalization",
-      "crashWith": "Other Fixed Object"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
       "state": "CA",
       "severity": "Property Damage. No Injured Reported",
       "crashWith": "SUV"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "AZ",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "Non-Motorist: Cyclist"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Motorcycle"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Heavy Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "GA",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "ZOOX",
-      "model": "Zoox",
-      "state": "NV",
-      "severity": "Unknown",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Heavy Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Tesla, Inc.",
-      "make": "TESLA",
-      "model": "Cybercab",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Avride Inc.",
-      "make": "HYUNDAI",
-      "model": "Ioniq 5",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "ZEEKR",
       "model": "RT",
@@ -1554,198 +888,8 @@
       "crashWith": "Passenger Car"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Stack AV",
-      "make": "PETERBILT",
-      "model": "579",
-      "state": "FL",
-      "severity": "No Injured Reported",
-      "crashWith": "Heavy Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "ZOOX",
-      "model": "Zoox",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Animal"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Heavy Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "FL",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Heavy Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Heavy Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "ZOOX",
-      "model": "Zoox",
-      "state": "NV",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Unknown",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
@@ -1754,58 +898,8 @@
       "crashWith": "Bus"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TN",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Serious W/ Hospitalization",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "FL",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Heavy Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
@@ -1814,98 +908,8 @@
       "crashWith": "SUV"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Tesla, Inc.",
-      "make": "TESLA",
-      "model": "Cybercab",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "ZOOX",
-      "model": "Zoox",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "FL",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "DC",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Heavy Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "FL",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "ZEEKR",
       "model": "RT",
@@ -1914,18 +918,8 @@
       "crashWith": "Passenger Car"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "First Responder Vehicle"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
@@ -1934,38 +928,8 @@
       "crashWith": "SUV"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Zoox, Inc.",
-      "make": "TOYOTA",
-      "model": "Highlander",
-      "state": "NV",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
@@ -1974,178 +938,158 @@
       "crashWith": "Passenger Car"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
       "state": "TX",
-      "severity": "Minor W/ Hospitalization",
-      "crashWith": "Other Fixed Object"
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Non-Motorist: Scooter - Skateboard"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Motional",
-      "make": "HYUNDAI",
-      "model": "Ioniq 5",
-      "state": "NV",
-      "severity": "Minor W/O Hospitalization",
-      "crashWith": "Non-Motorist: Cyclist"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "FL",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Motorcycle"
-    },
-    {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
       "state": "CA",
       "severity": "Property Damage. No Injured Reported",
       "crashWith": "Passenger Car"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
       "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
+      "severity": "No Injured Reported",
       "crashWith": "SUV"
     },
     {
-      "date": "SEP-2026",
-      "ym": "2026-09",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "AUG-2026",
-      "ym": "2026-08",
-      "entity": "Tesla, Inc.",
-      "make": "TESLA",
-      "model": "Model Y",
-      "state": "TX",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
-    },
-    {
-      "date": "AUG-2026",
-      "ym": "2026-08",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "AUG-2026",
-      "ym": "2026-08",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Unknown",
-      "crashWith": "Other, see Narrative"
-    },
-    {
-      "date": "AUG-2026",
-      "ym": "2026-08",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Van"
-    },
-    {
-      "date": "AUG-2026",
-      "ym": "2026-08",
-      "entity": "Waymo LLC",
-      "make": "ZEEKR",
-      "model": "RT",
-      "state": "MI",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Other Fixed Object"
-    },
-    {
-      "date": "AUG-2026",
-      "ym": "2026-08",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "AZ",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Motorcycle"
-    },
-    {
-      "date": "AUG-2026",
-      "ym": "2026-08",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
-    },
-    {
-      "date": "AUG-2026",
-      "ym": "2026-08",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
       "state": "GA",
       "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Pickup Truck"
+      "crashWith": "Passenger Car"
     },
     {
-      "date": "AUG-2026",
-      "ym": "2026-08",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
+      "state": "FL",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other, see Narrative"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
       "state": "CA",
       "severity": "Property Damage. No Injured Reported",
       "crashWith": "SUV"
     },
     {
-      "date": "AUG-2026",
-      "ym": "2026-08",
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "FL",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "First Responder Vehicle"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "NV",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "GA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "ZEEKR",
       "model": "RT",
@@ -2154,18 +1098,48 @@
       "crashWith": "Passenger Car"
     },
     {
-      "date": "AUG-2026",
-      "ym": "2026-08",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
-      "state": "TX",
+      "state": "AZ",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Heavy Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "AZ",
       "severity": "Property Damage. No Injured Reported",
       "crashWith": "Other Fixed Object"
     },
     {
-      "date": "AUG-2026",
-      "ym": "2026-08",
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Avride Inc.",
+      "make": "HYUNDAI",
+      "model": "Ioniq 5",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
@@ -2174,38 +1148,88 @@
       "crashWith": "Passenger Car"
     },
     {
-      "date": "AUG-2026",
-      "ym": "2026-08",
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "AZ",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
       "state": "CA",
       "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
+      "crashWith": "Pickup Truck"
     },
     {
-      "date": "AUG-2026",
-      "ym": "2026-08",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
       "state": "TX",
       "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Passenger Car"
+      "crashWith": "Bus"
     },
     {
-      "date": "AUG-2026",
-      "ym": "2026-08",
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Avride Inc.",
+      "make": "HYUNDAI",
+      "model": "Ioniq 5",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
       "state": "CA",
       "severity": "Property Damage. No Injured Reported",
-      "crashWith": "SUV"
+      "crashWith": "Passenger Car"
     },
     {
-      "date": "AUG-2026",
-      "ym": "2026-08",
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "FL",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other, see Narrative"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Non-Motorist: Scooter - Skateboard"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "FL",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Van"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
@@ -2214,18 +1238,8 @@
       "crashWith": "Heavy Truck"
     },
     {
-      "date": "AUG-2026",
-      "ym": "2026-08",
-      "entity": "Waymo LLC",
-      "make": "JAGUAR",
-      "model": "I-PACE",
-      "state": "CA",
-      "severity": "Property Damage. No Injured Reported",
-      "crashWith": "Van"
-    },
-    {
-      "date": "AUG-2026",
-      "ym": "2026-08",
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
@@ -2234,14 +1248,1004 @@
       "crashWith": "SUV"
     },
     {
-      "date": "AUG-2026",
-      "ym": "2026-08",
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Minor W/O Hospitalization",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "GA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Heavy Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "FL",
+      "severity": "Minor W/O Hospitalization",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "LA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other, see Narrative"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Bus"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TN",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "AZ",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
       "entity": "Waymo LLC",
       "make": "JAGUAR",
       "model": "I-PACE",
       "state": "CA",
       "severity": "Property Damage. No Injured Reported",
       "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Van"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Minor W/O Hospitalization",
+      "crashWith": "Heavy Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "GA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "AZ",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Animal"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waabi",
+      "make": "PETERBILT",
+      "model": "579",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Heavy Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "GA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "AZ",
+      "severity": "Unknown",
+      "crashWith": "Other, see Narrative"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Van"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "NV",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Van"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TN",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Bus"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "FL",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other, see Narrative"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Bus"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other, see Narrative"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CO",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other, see Narrative"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Motorcycle"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "NV",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "LA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "Hyundai",
+      "model": "Ioniq-5",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Animal"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "May Mobility",
+      "make": "TOYOTA",
+      "model": "Sienna",
+      "state": "TX",
+      "severity": "No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "May Mobility",
+      "make": "TOYOTA",
+      "model": "Sienna",
+      "state": "TX",
+      "severity": "No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Serious W/ Hospitalization",
+      "crashWith": "Van"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "FL",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "GA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "AZ",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "AZ",
+      "severity": "Moderate W/O Hospitalization",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Minor W/O Hospitalization",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Model Y",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other, see Narrative"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Heavy Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "AZ",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Nuro",
+      "make": "Lucid",
+      "model": "Gravity",
+      "state": "CA",
+      "severity": "Minor W/ Hospitalization",
+      "crashWith": "Other, see Narrative"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Heavy Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "AZ",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "GA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Van"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Cybercab",
+      "state": "TX",
+      "severity": "Minor W/O Hospitalization",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Minor W/O Hospitalization",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other, see Narrative"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Cybercab",
+      "state": "TX",
+      "severity": "Unknown",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Minor W/O Hospitalization",
+      "crashWith": "Bus"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Minor W/O Hospitalization",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "FL",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Animal"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Van"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "FL",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "AZ",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Minor W/ Hospitalization",
+      "crashWith": "Heavy Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Model Y",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Model Y",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Cybercab",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "Tesla",
+      "model": "Cybercab",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Model Y",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Model Y",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Cybercab",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "FL",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Other Fixed Object"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "GA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Heavy Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "NV",
+      "severity": "Moderate W/ Hospitalization",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Tesla, Inc.",
+      "make": "TESLA",
+      "model": "Model Y",
+      "state": "TX",
+      "severity": "Unknown",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "SUV"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "ZEEKR",
+      "model": "RT",
+      "state": "NC",
+      "severity": "Minor W/ Hospitalization",
+      "crashWith": "Heavy Truck"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "TX",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "GA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Passenger Car"
+    },
+    {
+      "date": "OCT-2026",
+      "ym": "2026-10",
+      "entity": "Waymo LLC",
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "state": "CA",
+      "severity": "Property Damage. No Injured Reported",
+      "crashWith": "Pickup Truck"
     }
   ]
 }
